@@ -106,29 +106,13 @@
 
 <h2>🔭 I'm currently working on:</h2>
 
-Since 2024 I've been a full-stack engineer at Snap! Mobile. I build the tools that schools, athletic directors, conferences, and fans use every day. That's 820+ pull requests across 19 repositories. They're all private, so they don't show up in the stats below. Lately I've been keeping rescheduled games, season rollovers, and facility bookings in sync across the products.
+Full-stack engineer at Snap! Mobile since 2024, building tools for schools, athletic directors, conferences, and fans. That's 820+ pull requests across 19 private repos, so they don't show in the stats below.
 
-- **📱 App Portal**, the admin portal behind schools' branded fan apps (Rails · React · TypeScript · Tailwind · Temporal · Redis · PostgreSQL)
-  - Built pages across the portal: the dashboard, players, games, events, tournament brackets, sponsors, promotions, playbooks, and videos. Also app customization (theme, splash screen, menus), imports, audit logs, onboarding, and the upgrade flow.
-  - Push notifications for AD Assist games, with analytics.
-  - Made the third-party and Snap! schedule syncs reliable with Temporal, and sped up PostgreSQL with indexes found through Query Insights.
-- **🗓️ AD Assist**, scheduling for athletic directors (PHP · Yii2 · JavaScript · PostgreSQL · Codeception)
-  - Events, officials' contracts, facilities, transportation, reports, and Excel/CSV imports and exports.
-  - Syncs games both ways with the Schedules API and facility-booking systems, including season rollovers and rescheduled games.
-  - Added a unit-test suite that runs against PostgreSQL in CI. Upgraded to PHP 8.2, cached the DB schema, and added New Relic and OpenReplay monitoring.
-- **🌐 School websites**, public athletics and activities sites (Next.js · TypeScript · GraphQL (Apollo) · Prisma · Rails · Tailwind)
-  - Built the 2026 site redesign: homepage, news, calendar, team pages, video highlights, custom pages, and the mobile layouts.
-  - Also work on the Control Panel CMS that schools edit their sites with, and the GraphQL API that feeds the sites (upgraded it from Node 18 to 22).
-- **🏆 League Keeper and Conference Sites**, conference and league management (Rails · Sidekiq · Active Admin · RSpec · Remix · React · Vite)
-  - Scores, standings, three-team (triangular) events, permissions, Excel import/export, schedule rollovers, and sync with the Schedules API.
-  - Built the public conference sites from scratch, with Jest tests and GitHub Actions deploys.
-- **➕ Also**
-  - **Registration:** online registration flows and mobile screens (Rails).
-  - **Schedules API:** the shared events service the products sync through (Node · Apollo GraphQL · Prisma · Temporal).
-  - **Store:** team-store filters, personalization, the phone layout, and stock limits (Next.js).
-  - **Calendar export:** iCal and Google Calendar feeds, plus the app's first RSpec suite.
-  - **Infrastructure:** launched League Keeper and Conference Sites on Kubernetes and Terraform. Set up New Relic, Sentry, OpenReplay, and Snyk across the apps.
-  - **And more:** React component libraries, the React Native and Android apps, and a 2025 hackathon project moving org data into Neo4j.
+- **📱 App Portal** (Rails, React): pages across the admin portal for schools' fan apps, push notifications, and schedule syncs on Temporal.
+- **🗓️ AD Assist** (PHP, Yii2): scheduling, contracts, facilities, two-way game syncs, and a PostgreSQL test suite in CI.
+- **🌐 School websites** (Next.js, GraphQL): built the 2026 redesign, plus work on its CMS and API.
+- **🏆 League Keeper and Conference Sites** (Rails, Remix): scores, standings, and scheduling. Built the conference sites from scratch.
+- **➕ Also:** Registration, Schedules API, Store, calendar export, Kubernetes/Terraform, and New Relic/Sentry monitoring.
 
 
 <a href="https://github.com/LehuaRyon"><img alt="LehuaRyon's GitHub Streak" src="https://streak-stats.demolab.com/?user=LehuaRyon&theme=react&hide_border=true&fire=F8D866&ring=F85D7F&currStreakNum=F85D7F&sideNums=F85D7F&currStreakLabel=F85D7F&sideLabels=F85D7F&dates=F85D7F"/></a>

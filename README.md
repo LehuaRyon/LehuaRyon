@@ -112,7 +112,7 @@ Full-stack engineer at Snap! Mobile since 2024, building tools for schools, athl
 - **🗓️ AD Assist** (PHP, Yii2): scheduling, contracts, facilities, two-way game syncs, and a PostgreSQL test suite in CI.
 - **🌐 School websites** (Next.js, GraphQL): built the 2026 redesign, plus work on its CMS and API.
 - **🏆 League Keeper and Conference Sites** (Rails, Remix): scores, standings, and scheduling. Built the conference sites from scratch.
-- **➕ Also:** Registration, Schedules API, Store, calendar export, Kubernetes/Terraform, and New Relic/Sentry monitoring.
+- **➕ Also:** Registration, Schedules API, Store, Calendar Export, Kubernetes/Terraform, and New Relic/Sentry monitoring.
 
 
 <a href="https://github.com/LehuaRyon"><img alt="LehuaRyon's GitHub Streak" src="https://streak-stats.demolab.com/?user=LehuaRyon&theme=react&hide_border=true&fire=F8D866&ring=F85D7F&currStreakNum=F85D7F&sideNums=F85D7F&currStreakLabel=F85D7F&sideLabels=F85D7F&dates=F85D7F"/></a>
